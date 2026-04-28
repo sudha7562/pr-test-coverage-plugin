@@ -1,0 +1,7 @@
+{
+  "name": "pr-test-coverage",
+  "version": "1.0.0",
+  "description": "Analyzes PR test coverage — fetches PR details, diff, review comments, linked test suites, L0 unit tests, and manual test cases. Generates a coverage report identifying what's tested, what's missing, and suggests new test cases.",
+  "authors": ["sudhakumari"],
+  "engines": ["copilot", "claude"]
+}
